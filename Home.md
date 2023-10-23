@@ -7,7 +7,7 @@ Welcome to the Smart Heater Lamp API Integration Guide! In this manual, we'll wa
 ## Table of Contents
 
 1. [Introduction](#introduction)
-2. [Prerequisites](#prerequisites)
+2. [Materials Needed for API Integration](#Materials Needed for API Integration)
 3. [Step 1: Setting Up Your Development Environment](#step-1-setting-up-your-development-environment)
 4. [Step 2: Understanding the API](#step-2-understanding-the-api)
 5. [Step 3: Arduino Code Implementation](#step-3-arduino-code-implementation)
@@ -35,10 +35,6 @@ To successfully integrate an API into your Arduino for the smart heater lamp pro
 - **Development Environment:** Install an Integrated Development Environment (IDE) for your Arduino, such as Arduino IDE or PlatformIO, to write, test, and upload your code.
 
 By gathering these materials, you'll be well-equipped to integrate the API into your Arduino and enhance the functionality of your smart heater lamp.
-
-## Prerequisites
-
-Here, we'll list the tools and materials you need, including the API documentation, Arduino, and any additional components.
 
 ## Step 1: Setting Up Your Development Environment
 
