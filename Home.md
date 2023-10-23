@@ -48,7 +48,14 @@ I am searching for an API that monitors local weather.
 
 - **AccuWeather API:** AccuWeather offers accurate weather information through its API, including current conditions, forecasts, and weather maps.
 
-After reviewing all three websites, I have concluded that **AccuWeather** is the best fit for the smart heater lamp.
+After reviewing all three websites, I have concluded that **OpenWeatherMap** is the best fit for the smart heater lamp.
+
+## Integrating the API Using a Tutorial
+
+I have discovered a helpful tutorial on YouTube that demonstrates how to transfer the API to the Arduino. You can watch the tutorial step by step for guidance. 
+
+[Watch the tutorial here](https://www.youtube.com/watch?v=AsNh1Z-iihw)
+
 
 ## Step 2: Understanding the API
 
@@ -83,5 +90,5 @@ To conduct this experiment and create the manual, we will use simple tools and A
 - **Visual Studio Code:** You'll use Visual Studio Code as the integrated development environment (IDE) to program and interact with the Arduino.
 
 By using these materials, we'll create a simplified version of a heater lamp and explore how it functions, offering a hands-on learning experience.
-## Stap 1
+
 
