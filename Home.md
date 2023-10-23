@@ -38,7 +38,17 @@ By gathering these materials, you'll be well-equipped to integrate the API into 
 
 ## Step 1: Setting Up Your Development Environment
 
-This step will guide you through preparing your development environment, including installing necessary software and libraries.
+Before I begin creating the product, I need to decide which API to use for the product. I have explored various websites that offer the API I'm looking for. 
+
+I am searching for an API that monitors local weather.
+
+- **OpenWeatherMap:** OpenWeatherMap provides various APIs for weather information, including current weather conditions, forecasts, and historical data.
+
+- **The Weather Channel API:** The Weather Channel offers APIs with comprehensive weather information, including forecasts, radar images, and maps.
+
+- **AccuWeather API:** AccuWeather offers accurate weather information through its API, including current conditions, forecasts, and weather maps.
+
+After reviewing all three websites, I have concluded that **AccuWeather** is the best fit for the smart heater lamp.
 
 ## Step 2: Understanding the API
 
