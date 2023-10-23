@@ -50,7 +50,7 @@ I am searching for an API that monitors local weather.
 
 After reviewing all three websites, I have concluded that **OpenWeatherMap** is the best fit for the smart heater lamp.
 
-## Integrating the API Using a Tutorial
+### Integrating the API Using a Tutorial
 
 I have discovered a helpful tutorial on YouTube that demonstrates how to transfer the API to the Arduino. You can watch the tutorial step by step for guidance. 
 
