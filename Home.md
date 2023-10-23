@@ -1,6 +1,4 @@
-Welcome to the Heater Lamp Manual!
 
-This guide will help you build a smart heater lamp using an Arduino. Our heater lamp is designed to efficiently and comfortably warm outdoor spaces. It's more than just a heat source; it's an integrated system that utilizes sensors and smart technology to provide you with a pleasant experience.
 
 # Smart Heater Lamp API Integration Guide
 
