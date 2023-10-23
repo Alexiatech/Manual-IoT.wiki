@@ -2,10 +2,49 @@ Welcome to the Heater Lamp Manual!
 
 This guide will help you build a smart heater lamp using an Arduino. Our heater lamp is designed to efficiently and comfortably warm outdoor spaces. It's more than just a heat source; it's an integrated system that utilizes sensors and smart technology to provide you with a pleasant experience.
 
-In this manual, you'll learn about the elements that make this heater lamp special, including the sensors, the mobile app, the physical switch, and, of course, the Arduino. We'll walk you through the steps to build your own smart heater lamp, so you can have complete control over the warmth in your outdoor area. Let's begin exploring the possibilities and construction steps of this exciting project.
+# Smart Heater Lamp API Integration Guide
 
-<img width="646" alt="Screenshot 2023-10-18 at 13 44 04" src="https://github.com/Alexiatech/Manual-IoT/assets/118124953/76c1ac34-a6c5-41ea-8dbd-ad55f1e4890c">
+Welcome to the Smart Heater Lamp API Integration Guide! In this manual, we'll walk you through the process of integrating an API into your Arduino to enhance the functionality of your smart heater lamp. This guide will provide a step-by-step explanation of how to connect your lamp to external services and expand its capabilities.
 
+## Table of Contents
+
+1. [Introduction](#introduction)
+2. [Prerequisites](#prerequisites)
+3. [Step 1: Setting Up Your Development Environment](#step-1-setting-up-your-development-environment)
+4. [Step 2: Understanding the API](#step-2-understanding-the-api)
+5. [Step 3: Arduino Code Implementation](#step-3-arduino-code-implementation)
+6. [Step 4: Testing and Troubleshooting](#step-4-testing-and-troubleshooting)
+7. [Conclusion](#conclusion)
+
+## Introduction
+
+In this section, we'll provide an overview of the integration process and explain the benefits of incorporating an API into your smart heater lamp.
+
+## Prerequisites
+
+Here, we'll list the tools and materials you need, including the API documentation, Arduino, and any additional components.
+
+## Step 1: Setting Up Your Development Environment
+
+This step will guide you through preparing your development environment, including installing necessary software and libraries.
+
+## Step 2: Understanding the API
+
+In this section, we'll explain the chosen API, its features, and how it will enhance the functionality of your smart heater lamp.
+
+## Step 3: Arduino Code Implementation
+
+You'll learn how to write and upload the Arduino code to connect with the API. We'll break down the code line by line for easy understanding.
+
+## Step 4: Testing and Troubleshooting
+
+We'll guide you through testing the integrated system and provide solutions for common issues.
+
+## Conclusion
+
+In the conclusion, we'll summarize the integration process and the benefits of enhancing your smart heater lamp with an API.
+
+This guide will help you leverage the full potential of your smart heater lamp by adding external connectivity. Let's get started!
 
 ## Materials Needed
 
