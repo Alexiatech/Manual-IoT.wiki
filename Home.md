@@ -32,7 +32,6 @@ To conduct this experiment and create the manual, we will use simple tools and A
 - **Visual Studio Code:** You'll use Visual Studio Code as the integrated development environment (IDE) to program and interact with the Arduino.
 
 By using these materials, we'll create a simplified version of a heater lamp and explore how it functions, offering a hands-on learning experience.
-## Stap 1
 
 ## Prerequisites
 
