@@ -3,7 +3,7 @@
 # Smart Heater Lamp API Integration Guide
 
 Welcome to the Smart Heater Lamp API Integration Guide! In this manual, we'll walk you through the process of integrating an API into your Arduino to enhance the functionality of your smart heater lamp. This guide will provide a step-by-step explanation of how to connect your lamp to external services and expand its capabilities.
-![manual_IoT](https://github.com/Alexiatech/Manual-IoT/assets/118124953/90f85455-0f5c-4ab4-a016-a0eb60b6f935){:height="200px" width="200px"}
+![manual_IoT](https://github.com/Alexiatech/Manual-IoT/assets/118124953/90f85455-0f5c-4ab4-a016-a0eb60b6f935){:height="100px" width="100px"}
 
 
 
