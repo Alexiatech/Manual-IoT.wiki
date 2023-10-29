@@ -50,12 +50,17 @@ Before I begin creating the product, I need to decide which API to use for the p
 I am searching for an API that monitors local weather.
 
 - **OpenWeatherMap:** OpenWeatherMap provides various APIs for weather information, including current weather conditions, forecasts, and historical data.
+![large](https://github.com/Alexiatech/Manual-IoT/assets/118124953/2537e29c-dbe8-4d11-a55f-9bb176941b45)
 
-- **The Weather Channel API:** The Weather Channel offers APIs with comprehensive weather information, including forecasts, radar images, and maps.
+
+- **Meteomatics the Weather Channel API:** The Weather Channel offers APIs with comprehensive weather information, including forecasts, radar images, and maps.
+![68747470733a2f2f7374617469632e6d6574656f6d61746963732e636f6d2f6d6574656f6d61746963732d6c6f676f2e706e67](https://github.com/Alexiatech/Manual-IoT/assets/118124953/802df481-e93e-425c-95f5-2e767b801457)
 
 - **AccuWeather API:** AccuWeather offers accurate weather information through its API, including current conditions, forecasts, and weather maps.
 
-After reviewing all three websites, I have concluded that **OpenWeatherMap** is the best fit for the smart heater lamp.
+![aw-logo-og-meta](https://github.com/Alexiatech/Manual-IoT/assets/118124953/124c3f32-e892-4cac-9806-050739ff9eb3)
+
+After reviewing all three websites, I have concluded that **OpenWeatherMap** is the best fit for this project.
 
 
 
