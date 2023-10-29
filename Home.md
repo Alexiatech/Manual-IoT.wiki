@@ -19,7 +19,11 @@ Welcome to the Smart Heater Lamp API Integration Guide! In this manual, we'll wa
 
 ## Introduction
 
-In this section, we'll provide an overview of the integration process and explain the benefits of incorporating an API into your smart heater lamp.
+In this document, I will guide you through the process of obtaining the necessary API and attempting to integrate it into the Arduino. The goal is to replicate how the system will function within a real heating lamp system. To achieve this, I will simulate the setup using lamps and sensors, and I'll search for a suitable API online to emulate the system.
+
+Throughout this documentation, I will not only detail the steps I've taken but also share any error messages I encounter and any challenges I face during this process.
+![web-api-la-gi](https://github.com/Alexiatech/Manual-IoT/assets/118124953/85352148-bc1e-424a-9e5b-3b247bfc3d64)
+
 
 ## Materials Needed for API Integration
 
