@@ -3,6 +3,8 @@
 # Smart Heater Lamp API Integration Guide
 
 Welcome to the Smart Heater Lamp API Integration Guide! In this manual, we'll walk you through the process of integrating an API into your Arduino to enhance the functionality of your smart heater lamp. This guide will provide a step-by-step explanation of how to connect your lamp to external services and expand its capabilities.
+[manual_IoT.pdf](https://github.com/Alexiatech/Manual-IoT/files/13199280/manual_IoT.pdf)
+
 
 ## Table of Contents
 
@@ -50,18 +52,17 @@ I am searching for an API that monitors local weather.
 
 After reviewing all three websites, I have concluded that **OpenWeatherMap** is the best fit for the smart heater lamp.
 
-### Integrating the API Using a Tutorial
-
-I have discovered a helpful tutorial on YouTube that demonstrates how to transfer the API to the Arduino. You can watch the tutorial step by step for guidance. 
-
-[Watch the tutorial here](https://www.youtube.com/watch?v=AsNh1Z-iihw)
 
 
 ## Step 2: Understanding the API
 
 In this section, we'll explain the chosen API, its features, and how it will enhance the functionality of your smart heater lamp.
 
+### Integrating the API Using a Tutorial
 
+I've come across a valuable YouTube tutorial that provides a step-by-step guide on how to integrate the API into the Arduino. You can watch this tutorial for comprehensive guidance.
+
+[Watch the tutorial here](https://www.youtube.com/watch?v=AsNh1Z-iihw)
 
 ## Step 3: Arduino Code Implementation
 
