@@ -61,6 +61,8 @@ I have discovered a helpful tutorial on YouTube that demonstrates how to transfe
 
 In this section, we'll explain the chosen API, its features, and how it will enhance the functionality of your smart heater lamp.
 
+
+
 ## Step 3: Arduino Code Implementation
 
 You'll learn how to write and upload the Arduino code to connect with the API. We'll break down the code line by line for easy understanding.
