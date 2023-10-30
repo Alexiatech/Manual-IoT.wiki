@@ -198,12 +198,98 @@ I examined the library, but it didn't indicate any issues. So, I couldn't make p
 
 To test if the API works with this code, I'll continue with that step.
 
+1. First, I've created a `config.h` file where I've added my personal Wi-Fi password. I included this file in my code.
 
-We'll guide you through testing the integrated system and provide solutions for common issues.
+2. After adding `config.h`, I checked if there were any error messages or if the program was running without issues.
+
+3. The error message I received was related to the memory usage of my program on the ESP8266. It appears that my program is using too much memory, which can lead to issues such as program errors or crashes.
+
+4. I then added the API for weather data with this code:
+
+```cpp
+https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid={API key}
+```
+However, I needed an API key, so I created an account on the website. I generated an API key named AlexiaIoT.
+<img width="1436" alt="Screenshot 2023-10-30 at 21 10 21" src="https://github.com/Alexiatech/Manual-IoT/assets/118124953/f08d7f32-ff3f-4a77-bded-07ebd697ea2a">
+
+I added this API key to my code:
+```cpp
+#include <Adafruit_NeoPixel.h>
+#include <Ultrasonic.h>
+#include "config.h"
+#include <ESP8266HTTPClient.h>
+
+#define PIN_LED        5
+#define NUM_LEDS       15
+#define TRIGGER_PIN    D8
+#define ECHO_PIN       D7
+#define MAX_DISTANCE   200
+
+Adafruit_NeoPixel strip = Adafruit_NeoPixel(NUM_LEDS, PIN_LED, NEO_GRB + NEO_KHZ800);
+Ultrasonic ultrasonic(TRIGGER_PIN, ECHO_PIN);
+
+void setup() {
+  // Initialize LED strip, Serial monitor, and connect to Wi-Fi.
+  // Wait for Wi-Fi connection to be established.
+
+  // ...
+}
+
+void loop() {
+  long distance = ultrasonic.read();
+
+  if (distance < MAX_DISTANCE) {
+    // Hand near the ultrasonic sensor
+    setColor(strip.Color(255, 69, 0));
+    strip.show();
+
+    // Retrieve weather information using the API
+    getWeatherData();
+  } else {
+    // Hand not near the ultrasonic sensor
+    setColor(strip.Color(0, 0, 0));
+    strip.show();
+  }
+}
+
+void setColor(uint32_t color) {
+  // Set LED strip color
+
+  // ...
+}
+
+void getWeatherData() {
+  HTTPClient http;
+  String weatherAPI = "https://api.openweathermap.org/data/2.5/weather?lat={lat}&lon={lon}&appid=" + API_KEY; // Replace {lat} and {lon} with the correct values
+
+  int httpCode = http.GET(weatherAPI);
+
+  if (httpCode > 0) {
+    String payload = http.getString();
+    Serial.println("Weather data received:");
+    Serial.println(payload);
+  } else {
+    Serial.println("Error fetching weather data.");
+  }
+
+  http.end();
+}
+```
+After making these changes, I rechecked the code to see if there were any errors.
+The code couldn't find the API key on the website. This might be because the device wasn't connecting to Wi-Fi, so I wasn't able to determine if the API was working or not.
+After encountering this issue, I decided to stop and document my progress. Hopefully, this can help someone else with their code.
+
+Feel free to copy and paste this markdown into your documentation or wherever it's needed.
+
 
 ## Conclusion
 
-In the conclusion, we'll summarize the integration process and the benefits of enhancing your smart heater lamp with an API.
+n this manual, we have walked through the process of creating a project using an ESP8266, an ultrasonic sensor, and an LED strip. The objective was to build a system that detects the presence of a hand using the ultrasonic sensor and responds by illuminating an LED strip with an light.
 
-This guide will help you leverage the full potential of your smart heater lamp by adding external connectivity. Let's get started!
+During the process, we encountered a memory usage issue on the ESP8266, which can lead to program errors or crashes. This issue highlights the importance of optimizing the code for memory efficiency.
 
+However, we encountered difficulties in connecting to the API due to Wi-Fi connectivity issues. This highlighted the significance of reliable Wi-Fi connectivity for IoT projects.
+
+In conclusion, this manual provides valuable insights into creating an IoT project using an ESP8266, ultrasonic sensor, and LED strip. It also demonstrates the importance of optimizing memory usage and ensuring reliable Wi-Fi connectivity for successful IoT applications. While the project has been documented up to this point, further troubleshooting and testing are recommended to achieve a fully functional IoT system.
+
+We hope this manual serves as a helpful starting point for your IoT endeavors, and it provides a foundation for expanding and customizing your own projects.
