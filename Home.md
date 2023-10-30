@@ -170,6 +170,7 @@ void setColor(uint32_t color) {
   }
 }
 
+```cpp
 
 However, after integrating this code into my manual, I encountered an issue where the light wouldn't turn on as expected.
 
@@ -183,21 +184,4 @@ We'll guide you through testing the integrated system and provide solutions for 
 In the conclusion, we'll summarize the integration process and the benefits of enhancing your smart heater lamp with an API.
 
 This guide will help you leverage the full potential of your smart heater lamp by adding external connectivity. Let's get started!
-
-## Materials Needed
-
-To conduct this experiment and create the manual, we will use simple tools and Arduino components to demonstrate how the heater lamp operates. For this experiment, you will require the following materials:
-
-- **Lamp:** A standard lamp will serve as the heating element for this project.
-
-- **Sensor:** You'll need a sensor, such as a motion sensor, to detect the presence of a person in the vicinity.
-
-- **Temperature Regulator:** A temperature control component will be used to adjust the heat output of the lamp.
-
-- **Arduino:** An Arduino board will be the brain of our project, responsible for controlling the lamp and sensor.
-
-- **Visual Studio Code:** You'll use Visual Studio Code as the integrated development environment (IDE) to program and interact with the Arduino.
-
-By using these materials, we'll create a simplified version of a heater lamp and explore how it functions, offering a hands-on learning experience.
-
 
