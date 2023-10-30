@@ -10,7 +10,7 @@ Welcome to the Smart Heater Lamp API Integration Guide! In this manual, we'll wa
 ## Table of Contents
 
 1. [Introduction](#introduction)
-2. [Materials Needed for API Integration](#Materials Needed for API Integration)
+2. [Materials Needed for API Integration](#materials-needed-for-api-integration)
 3. [Step 1: Setting Up Your Development Environment](#step-1-setting-up-your-development-environment)
 4. [Step 2: Understanding the API](#step-2-understanding-the-api)
 5. [Step 3: Arduino Code Implementation](#step-3-arduino-code-implementation)
