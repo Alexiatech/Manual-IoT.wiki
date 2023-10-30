@@ -123,6 +123,59 @@ You'll learn how to write and upload the Arduino code to connect with the API. W
 
 ## Step 4: Testing and Troubleshooting
 
+To kick off the API code, I needed to have a code that allows the sensor and light to function. I found this code through a combination of Google and ChatGPT.
+
+```cpp
+#include <Adafruit_NeoPixel.h>  // Include the Adafruit NeoPixel library
+#include <Ultrasonic.h>         // Include the Grove Ultrasonic Ranger library
+
+#define PIN_LED        5       // Pin for the LED strip
+#define NUM_LEDS       15      // Number of LEDs in the strip
+#define TRIGGER_PIN    D8      // Trig pin of the ultrasonic sensor
+#define ECHO_PIN       D7      // Echo pin of the ultrasonic sensor
+#define MAX_DISTANCE   200     // Maximum detection distance in centimeters
+
+Adafruit_NeoPixel strip = Adafruit_NeoPixel(NUM_LEDS, PIN_LED, NEO_GRB + NEO_KHZ800);
+Ultrasonic ultrasonic(TRIGGER_PIN, ECHO_PIN);
+
+void setup() {
+  strip.begin();
+  strip.show(); // Initialize LED strip
+
+  Serial.begin(115200);
+
+  // Wait for serial monitor to open
+  while (!Serial);
+
+  Serial.println("Ultrasonic Sensor Test");
+}
+
+void loop() {
+  long distance = ultrasonic.MeasureInCentimeters();
+
+  if (distance < MAX_DISTANCE) {
+    // Hand in the vicinity of the ultrasonic sensor
+    setColor(strip.Color(255, 69, 0)); // Orange color
+    strip.show();
+  } else {
+    // Hand not in the vicinity of the ultrasonic sensor
+    setColor(strip.Color(0, 0, 0)); // Turn off
+    strip.show();
+  }
+}
+
+void setColor(uint32_t color) {
+  for (int i = 0; i < NUM_LEDS; i++) {
+    strip.setPixelColor(i, color);
+  }
+}
+
+
+However, after integrating this code into my manual, I encountered an issue where the light wouldn't turn on as expected.
+
+To troubleshoot and verify the Arduino's functionality, I initially conducted some tests to ensure everything was in working order.
+
+
 We'll guide you through testing the integrated system and provide solutions for common issues.
 
 ## Conclusion
