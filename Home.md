@@ -78,7 +78,9 @@ I've come across a valuable YouTube tutorial that provides a step-by-step guide 
 
 Thanks to a YouTube tutorial, I now understand how to implement the API in my code.
 
-###stap 1 : Begin by navigating to the website [OpenWeatherMap](https://openweathermap.org).
+### Step 1
+
+Begin by navigating to the website [OpenWeatherMap](https://openweathermap.org).
 
 - At the top of the page, click on **API**.
 ![IoTim1](https://github.com/Alexiatech/Manual-IoT/assets/118124953/74162f51-84dd-4ad0-88ec-e0df5384b1a2)
