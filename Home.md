@@ -168,9 +168,8 @@ void setColor(uint32_t color) {
   for (int i = 0; i < NUM_LEDS; i++) {
     strip.setPixelColor(i, color);
   }
-}
+} ...
 
-...
 
 However, after integrating this code into my manual, I encountered an issue where the light wouldn't turn on as expected.
 
