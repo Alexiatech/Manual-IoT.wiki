@@ -97,7 +97,7 @@ With the desired weather data in hand, the Arduino ESP32 decides how to show it.
 
 And that's how the Arduino ESP32 connects to Wi-Fi, chats with the API, and brings back the weather news from around the world to display it in a way you prefer.
 <img width="920" alt="Screenshot 2023-10-30 at 15 31 47" src="https://github.com/Alexiatech/Manual-IoT/assets/118124953/cd9f7284-88f1-4b7e-bdad-6d527679af68">
-
+copy the API code on this site and i will explain the furter steps after i guid you to my code. 
 
 ## Step 3: Arduino Code Implementation
 
@@ -197,10 +197,6 @@ Make sure to use the right function name and parameters to resolve this error. I
 I examined the library, but it didn't indicate any issues. So, I couldn't make progress with that approach.
 
 To test if the API works with this code, I'll continue with that step.
-
-However, after integrating this code into my manual, I encountered an issue where the light wouldn't turn on as expected.
-
-To troubleshoot and verify the Arduino's functionality, I initially conducted some tests to ensure everything was in working order.
 
 
 We'll guide you through testing the integrated system and provide solutions for common issues.
