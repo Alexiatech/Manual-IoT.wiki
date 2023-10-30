@@ -169,8 +169,8 @@ void setColor(uint32_t color) {
     strip.setPixelColor(i, color);
   }
 }
-```cpp
 
+...
 
 However, after integrating this code into my manual, I encountered an issue where the light wouldn't turn on as expected.
 
