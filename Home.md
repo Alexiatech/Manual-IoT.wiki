@@ -76,6 +76,22 @@ I've come across a valuable YouTube tutorial that provides a step-by-step guide 
 
 ## Step 3: Arduino Code Implementation
 
+Thanks to a YouTube tutorial, I now understand how to implement the API in my code.
+
+###stap 1 : Begin by navigating to the website [OpenWeatherMap](https://openweathermap.org).
+
+- At the top of the page, click on **API**.
+![IoTim1](https://github.com/Alexiatech/Manual-IoT/assets/118124953/74162f51-84dd-4ad0-88ec-e0df5384b1a2)
+
+
+This will take you to a page. Scroll down until you find **Current & Forecast weather data collection**, and under that, you will see the API for Current Weather Data. Click on **API doc**.
+![IoTim2](https://github.com/Alexiatech/Manual-IoT/assets/118124953/63f436d6-b930-4f95-9ddd-dca16398a4ae)
+
+
+Here, you'll find a page that explains how to add the API to your code.
+<img width="1438" alt="Screenshot 2023-10-30 at 14 48 22" src="https://github.com/Alexiatech/Manual-IoT/assets/118124953/2e9d2554-b557-4256-a837-f43e109ec5fa">
+
+
 You'll learn how to write and upload the Arduino code to connect with the API. We'll break down the code line by line for easy understanding.
 
 ## Step 4: Testing and Troubleshooting
