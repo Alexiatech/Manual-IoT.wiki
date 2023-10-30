@@ -64,6 +64,7 @@ After reviewing all three websites, I have concluded that **OpenWeatherMap** is 
 
 
 
+
 ## Step 2: Understanding the API
 
 In this section, we'll explain the chosen API, its features, and how it will enhance the functionality of your smart heater lamp.
@@ -73,6 +74,28 @@ In this section, we'll explain the chosen API, its features, and how it will enh
 I've come across a valuable YouTube tutorial that provides a step-by-step guide on how to integrate the API into the Arduino. You can watch this tutorial for comprehensive guidance.
 
 [Watch the tutorial here](https://www.youtube.com/watch?v=AsNh1Z-iihw)
+
+**Step 1: Wi-Fi Connection**
+Imagine your Arduino ESP32 as a traveler looking for a network to connect to. It searches for the Wi-Fi network's SSID (name) and, once found, uses the secret Wi-Fi password to gain access. Now it's connected to your local network.
+
+**Step 2: HTTP Request**
+Our traveler decides to send a message to a distant server, the API, using an HTTP request. This message, in the form of a URL, tells the API what data it wants. For weather data, the URL might say, "Tell me the weather at my location."
+
+**Step 3: Sending the Request**
+With the message prepared, the Arduino ESP32 sends it to the API's server using its newfound Wi-Fi connection. It's like sending a letter to a pen pal.
+
+**Step 4: API Response**
+The API server receives the message and understands that our traveler wants weather data. It gathers the information and sends back a response. It's as if the traveler's pen pal has written back with the requested details.
+
+**Step 5: Data Parsing**
+Now, the Arduino ESP32 receives the response, but it's like receiving a book with all the weather data of the world. To find what it needs, our traveler reads through the book (parses the data) to get specific information, like temperature, humidity, and conditions for the traveler's location.
+
+**Step 6: Displaying the Data**
+With the desired weather data in hand, the Arduino ESP32 decides how to show it. It could be on a screen, spoken through a speaker, or sent through the airwaves via radio signals. Our traveler can now understand and use the weather information.
+
+And that's how the Arduino ESP32 connects to Wi-Fi, chats with the API, and brings back the weather news from around the world to display it in a way you prefer.
+<img width="920" alt="Screenshot 2023-10-30 at 15 31 47" src="https://github.com/Alexiatech/Manual-IoT/assets/118124953/cd9f7284-88f1-4b7e-bdad-6d527679af68">
+
 
 ## Step 3: Arduino Code Implementation
 
