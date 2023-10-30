@@ -125,7 +125,7 @@ You'll learn how to write and upload the Arduino code to connect with the API. W
 
 To kick off the API code, I needed to have a code that allows the sensor and light to function. I found this code through a combination of Google and ChatGPT.
 
-````
+```ruby
 #include <Adafruit_NeoPixel.h>  // Include the Adafruit NeoPixel library
 #include <Ultrasonic.h>         // Include the Grove Ultrasonic Ranger library
 
@@ -168,7 +168,7 @@ void setColor(uint32_t color) {
   for (int i = 0; i < NUM_LEDS; i++) {
     strip.setPixelColor(i, color);
   }
-} ````
+} ```
 
 
 However, after integrating this code into my manual, I encountered an issue where the light wouldn't turn on as expected.
