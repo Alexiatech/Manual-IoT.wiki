@@ -75,6 +75,8 @@ I've come across a valuable YouTube tutorial that provides a step-by-step guide 
 
 [Watch the tutorial here](https://www.youtube.com/watch?v=AsNh1Z-iihw)
 
+### Connecting Arduino ESP32 to Wi-Fi and Retrieving Weather Data via API
+
 **Step 1: Wi-Fi Connection**
 Imagine your Arduino ESP32 as a traveler looking for a network to connect to. It searches for the Wi-Fi network's SSID (name) and, once found, uses the secret Wi-Fi password to gain access. Now it's connected to your local network.
 
