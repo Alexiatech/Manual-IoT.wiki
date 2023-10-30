@@ -171,6 +171,32 @@ void setColor(uint32_t color) {
 }
 ```
 
+// I changed this line to see if the error is resolved.
+long distance = ultrasonic.read(); // Use 'read' instead of 'MeasureInCentimeters'
+
+// I kept receiving the same error, so I looked into possible solutions.
+
+I encountered an error message while uploading my code to an ESP8266 board. In this specific case, it seemed to be related to the library I was using, Ultrasonic. The error message indicated that the "Ultrasonic" class didn't have a function named "MeasureInCentimeters."
+
+This error can occur for various reasons:
+
+1. You might have installed the wrong version of the Ultrasonic library, which doesn't have the expected functions.
+
+2. It's possible that the function name has changed in a newer version of the library.
+
+To address this issue, you can try the following:
+
+- Check if you have the correct version of the Ultrasonic library installed. You can attempt to use an older version of the library if available, which includes the "MeasureInCentimeters" function.
+
+- Consult the library's documentation or examples to see if there have been changes in function names or how to use the library.
+
+- If you're uncertain about which function to use, you can search through the library files or study the examples to find the correct function name and parameters.
+
+Make sure to use the right function name and parameters to resolve this error. If you have specific code where this error occurs, please share it here, so I can provide more targeted assistance.
+
+I examined the library, but it didn't indicate any issues. So, I couldn't make progress with that approach.
+
+To test if the API works with this code, I'll continue with that step.
 
 However, after integrating this code into my manual, I encountered an issue where the light wouldn't turn on as expected.
 
